@@ -1,0 +1,1 @@
+1..62 | ForEach-Object { $ip = "23.150.24." + ($_ + 192); Test-Connection -ComputerName $ip -Count 1 -Quiet } | ForEach-Object { if ($_ -eq $true) { $ip } } 
